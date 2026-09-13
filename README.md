@@ -1,7 +1,5 @@
 # Coin Recognition Application
 
-[Friendly coffee donation here](https://www.paypal.com/ncp/payment/Z36XJEEA4MNV6) 
-
 A desktop application for recognizing years and mint marks on US cents using computer vision and machine learning techniques.
 
 <img width="1758" height="982" alt="{BCC4B92F-0458-4507-BBCD-B19E4C25BB4E}" src="https://github.com/user-attachments/assets/fbe8cf7a-c538-4709-b56d-f238ede69170" />
@@ -95,7 +93,7 @@ coin-analysis/
 
 ## Training Your Own Model
 
-The application comes with a basic model, but you can train your own model using your own dataset:
+The application comes with a basic model; you can train your own model using your own dataset:
 
 1. Collect images of US cents with visible years and mint marks
 2. Place the images in the `data/raw` directory
@@ -106,6 +104,14 @@ The application comes with a basic model, but you can train your own model using
 
 - [TECH_DEBT.md](TECH_DEBT.md): what is still open, what is deliberately left and what only
   looks like debt, including the settled decision on this project's direction.
+
+## Supporting the project
+
+Coin Recognition is free and stays free. There is no paid tier, no licence key and no feature held
+back behind a donation. If it has saved you time or simply been useful, a donation supports its
+maintenance and continued development.
+
+<a href="https://www.paypal.com/ncp/payment/R8L5MHERSHXDC"><img src="docs/donate.png" alt="Donate to Coin Recognition" width="120"></a>
 
 ## License
 
